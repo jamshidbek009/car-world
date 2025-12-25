@@ -1,0 +1,42 @@
+body{
+  background: url(rasmlar/images.jpeg) no-repeat;
+background-size: 100% ;
+}
+.custom-navbar {
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  padding: 12px 20px;
+  border-radius: 0 0 18px 18px;
+}
+
+.custom-navbar .nav-link {
+  color: #ddd !important;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #fff !important;
+  transform: scale(1.05);
+}
+
+.custom-navbar .navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white !important;
+}
+
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.navbar-toggler-icon {
+  filter: brightness(100%);
+}
+
+img {
+  height: 305px;
+}
+.cardlar{
+  background-color: darkgray;
+}

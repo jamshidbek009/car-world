@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  padding: 0 20px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.card-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: calc(100% - 40px);
+  margin: 0 auto;
+  padding: 40px 0;
+  overflow-x: auto;
+}
+
+.card {
+  width: calc((100% - 40px - 120px) / 5);
+  aspect-ratio: 1 / 1;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  /* BO‘SH JOY YO‘Q QILINDI */
+  min-width: 150px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 28px rgba(0, 0, 0, 0.25);
+}
+
+.card img {
+  width: 360px;
+  height: 100%;
+  flex-grow: 1;
+  object-fit: cover;
+  background-color: #ddd;
+
+}
+
+.card a {
+  width: 100%;
+  padding: 16px;
+  font-size: 18px;
+  border: none;
+  background-color: #333;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+}
+
+/* Rang variantlari */
+.card.all {
+  background-size: 100%;
+}
+
+.card.supercar {
+  background-color: #f0f8ff;
+}
+
+.card.hypercar {
+  background-color: #fff0f5;
+}
+
+.card.crossover {
+  background-color: #f5fff5;
+}
+
+.card.truck {
+  background-color: #fffaf0;
+}
+
+@media (max-width: 1100px) {
+  .card-container {
+    flex-wrap: wrap;
+  }
+
+  .card {
+    width: calc((100% - 60px) / 2);
+    min-width: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: 100%;
+    min-width: auto;
+  }
+}
